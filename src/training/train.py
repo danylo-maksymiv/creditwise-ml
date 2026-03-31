@@ -9,3 +9,10 @@ def train_baseline():
 
     pass
 
+
+def train_xgboost():
+
+    wandb.init(project="creditwise-scoring", name="xgb-v1.1")
+
+    pass
+
