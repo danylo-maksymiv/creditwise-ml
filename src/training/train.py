@@ -16,3 +16,10 @@ def train_xgboost():
 
     pass
 
+
+def train_nn():
+
+    wandb.init(project="creditwise-scoring", name="nn-v2.0")
+
+    pass
+
